@@ -1,0 +1,58 @@
+The lensing of the microwave background and the cosmic shear in the halo model of the dark-matter papers (lensing_and_shear.py)
+   the machinery: a copy of the code of the dark-matter papers whose README names release 1.0.6 as its newest
+
+1. the release's own background, the standard model's Planck 2018 fit (the known answer)
+   H0 67.360 km/s/Mpc, ombh2 0.02237, omch2 0.12000, one species of 0.06 eV, ns 0.96490, ln(1e10 A_s) 3.04400, tau 0.05440; matter share 0.3152, baryon share 0.04930, flat
+   the standard power: sigma8 0.8109, matter share 0.3152
+                                                                                             Planck   chi2     ACT   chi2   shear    chi2  fitted
+   the systems above 1e13 solar masses at 7.6 times their baryons (the run web-model):
+      the standard model                                                                     0.9982   9.00  0.9921  13.84  1.4696  342.45  274.59
+      standard halos for every body                                                          0.9990   8.93  0.9926  13.79  1.4235  329.04  273.72
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  1.0006   9.01  0.9949  13.75  1.6829  420.88  279.53
+   the systems above 1e13 solar masses at the cosmic proportion (the run web-model-cosmic):
+      the standard model                                                                     0.9982   9.00  0.9921  13.84  1.4696  342.45  274.59
+      standard halos for every body                                                          0.9990   8.93  0.9926  13.79  1.4235  329.04  273.72
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  0.9981   8.95  0.9918  13.82  1.4663  339.95  272.67
+   known answer: the largest relative difference from the runs' stored statistics is 0.0e+00; the shear's chi^2 with the amplitude fitted differs from the release's by at most 0.004
+   columns: predicted over measured power for Planck and ACT, with chi^2 at unit amplitude; the same for the shear, with chi^2 at unit amplitude and with the amplitude fitted
+
+2. the fit with every free-streaming species massless
+   H0 68.077 km/s/Mpc, ombh2 0.02249, omch2 0.11840, every species massless, ns 0.96795, ln(1e10 A_s) 3.05018, tau 0.05896; matter share 0.3040, baryon share 0.04853, flat
+   the standard power: sigma8 0.8203, matter share 0.3040
+                                                                                             Planck   chi2     ACT   chi2   shear    chi2  fitted
+   the systems above 1e13 solar masses at 7.6 times their baryons (the run web-model):
+      the standard model                                                                     1.0001   8.93  0.9936  13.81  1.4313  331.55  274.31
+      standard halos for every body                                                          1.0009   8.87  0.9941  13.78  1.3860  319.37  273.41
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  1.0024   8.94  0.9963  13.73  1.6379  402.66  279.30
+   the systems above 1e13 solar masses at the cosmic proportion (the run web-model-cosmic):
+      the standard model                                                                     1.0001   8.93  0.9936  13.81  1.4313  331.55  274.31
+      standard halos for every body                                                          1.0009   8.87  0.9941  13.78  1.3860  319.37  273.41
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  1.0000   8.88  0.9934  13.80  1.4270  328.77  272.36
+   columns: predicted over measured power for Planck and ACT, with chi^2 at unit amplitude; the same for the shear, with chi^2 at unit amplitude and with the amplitude fitted
+
+3. the paper's fit, one free-streaming species of 0.06 eV
+   H0 68.004 km/s/Mpc, ombh2 0.02256, omch2 0.11738, one species of 0.06 eV, ns 0.97020, ln(1e10 A_s) 3.05029, tau 0.06014; matter share 0.3040, baryon share 0.04878, flat
+   the standard power: sigma8 0.8042, matter share 0.3040
+                                                                                             Planck   chi2     ACT   chi2   shear    chi2  fitted
+   the systems above 1e13 solar masses at 7.6 times their baryons (the run web-model):
+      the standard model                                                                     0.9730   9.66  0.9653  15.45  1.3639  314.62  273.93
+      standard halos for every body                                                          0.9738   9.54  0.9658  15.39  1.3230  305.28  273.15
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  0.9752   9.49  0.9678  15.13  1.5618  374.44  278.70
+   the systems above 1e13 solar masses at the cosmic proportion (the run web-model-cosmic):
+      the standard model                                                                     0.9730   9.66  0.9653  15.45  1.3639  314.62  273.93
+      standard halos for every body                                                          0.9738   9.54  0.9658  15.39  1.3230  305.28  273.15
+      the paper's model: the bodies below 1e13 solar masses boosted, no boost in the systems  0.9729   9.63  0.9650  15.47  1.3627  312.64  271.98
+   columns: predicted over measured power for Planck and ACT, with chi^2 at unit amplitude; the same for the shear, with chi^2 at unit amplitude and with the amplitude fitted
+
+4. The numbers of Section IV.D and Figure 9 that the halo model computes
+   lensing of the microwave background, predicted over measured power: the standard model 0.973 (Planck) and 0.965 (ACT), short by 2.7% and 3.5%, chi^2 9.7 and 15.5; the paper's model 0.975 and 0.968, short by 2.5% and 3.2%, chi^2 9.5 and 15.1
+   the paper's model with every species massless: lensing chi^2 8.9 (Planck) and 13.7 (ACT)
+   the standard model at its own Planck 2018 fit: lensing 0.998 (Planck) and 0.992 (ACT); shear 1.470 times the data
+   cosmic shear: the standard model 1.364 times the measured power (chi^2 314.6), 16.8% in amplitude; the paper's model 1.562 (chi^2 374.4)
+   the paper's model over the standard model: 0.198 of the measured power, 14.5% more power, 7.0% in amplitude; the standard model shares 0.648 of the paper's model's excess over the data; chi^2 +59.8
+   with the amplitude fitted: 278.7 against 273.9, a difference of +4.8
+   standard halos for every body: shear 1.323 times the data (chi^2 305.3), -0.041 of the measured power from the standard model's
+   the systems at the cosmic proportion: shear 1.363 against the standard model's 1.364 (chi^2 312.6 against 314.6; with the amplitude fitted 272.0 against 273.9)
+   the systems at 7.6 times their baryons over the cosmic proportion: shear power +14.6%, lensing power +0.23% (Planck) and +0.29% (ACT)
+
+total time 11 s

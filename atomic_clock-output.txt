@@ -1,0 +1,22 @@
+The atomic clock that the microwave pattern holds, and the times along the trajectory (atomic_clock.py)
+   the paper's fit on the closed shell: h 0.68004, ombh2 0.02256, one species of 0.06 eV, the matter share 0.304; helium by mass 0.245; z* = 1089.4
+
+1. The two-photon decay rate that Planck reads from the band powers
+   the band powers alone (Eq. 82b): 7.72 +- 0.60 per s, 0.939 +- 0.073 of the theoretical 8.2206 per s; two standard deviations span 6.52 to 8.92 per s
+   with the acoustic distances (Eq. 82d): 7.75 +- 0.61 per s, 0.943 +- 0.074 of the theoretical 8.2206 per s; two standard deviations span 6.53 to 8.97 per s
+
+2. A three-level atom with the trajectory run F times faster than the atoms tick
+   the regular trajectory, two-photon rate 8.2206 per s       peak of the visibility at z  1079.2, width  202.4; optical depth 1 at z  1090.3; ionized share at z* = 1089.4: 0.1296
+   two-photon rate 6.52 per s, the lower edge                 peak of the visibility at z  1068.1, width  200.1; optical depth 1 at z  1079.7; ionized share at z* = 1089.4: 0.1456
+   the lower edge moves the visibility's peak by -11.10 in redshift; a trajectory faster by 1.249 moves it as far
+   the trajectory up to z* compressed into 5.50 yr, faster by 67,984 peak of the visibility at z    30.3, width   82.5; optical depth 1 at z    64.4; ionized share at z* = 1089.4: 0.9755
+
+3. The spans of the recombination along the trajectory, on its clock
+   the surface at z* = 1089.4: 374,079 yr; today: 13.810 Gyr
+   hydrogen 99 percent ionized at z = 1574, 199,872 yr; the visibility above half its peak from z = 1170 to 968, 331,468 to 456,105 yr
+   from hydrogen 99 percent ionized to the visibility's late half-peak: 256,233 yr
+
+4. The trajectory 6,000 years after its beginning
+   1 + z = 10,714, where the light is at 29,201 K
+
+total time 2 s
