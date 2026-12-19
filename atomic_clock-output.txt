@@ -16,7 +16,9 @@ The atomic clock that the microwave pattern holds, and the times along the traje
    hydrogen 99 percent ionized at z = 1574, 199,872 yr; the visibility above half its peak from z = 1170 to 968, 331,468 to 456,105 yr
    from hydrogen 99 percent ionized to the visibility's late half-peak: 256,233 yr
 
-4. The trajectory 6,000 years after its beginning
-   1 + z = 10,714, where the light is at 29,201 K
+4. The times along the trajectory
+   6,000 years after its beginning: 1 + z = 10,714, where the light is at 29,201 K
+   at z = 30 and z = 20, where the first stars form in standard cosmology: 100 and 179 Myr
+   the Bullet Cluster, z = 0.296: the trajectory reaches it 10.33 Gyr after its beginning; Earth sees it at an age of 4,630 yr, in which galaxies at 1,000 to 3,000 km/s cross 4.7 to 14.2 pc
 
-total time 2 s
+total time 3 s

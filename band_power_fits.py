@@ -79,7 +79,7 @@ def main():
                    dict(ombh2=1.0e-4, omch2=1.0e-3, theta=2.0e-4, ns=3.0e-3, logA=1.0e-2, tau=5.0e-3), cm.camb_standard)
     r_std = cm.report(P, 'the standard flat model with six parameters, one neutrino of 0.06 eV, N_eff = 3.046', std, lk, desi,
                       *cm.fit(std, lk, wchol))
-    P(f'      CAMB runs {std.ncalls}, time so far {P.elapsed():.0f} s')
+    P(f"      the 398 polarization band powers: {r_std['parts']['TE'] + r_std['parts']['EE']:.1f}; CAMB runs {std.ncalls}, time so far {P.elapsed():.0f} s")
     std_c = r_std['c']
 
     P('')

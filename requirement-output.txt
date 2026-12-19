@@ -1,0 +1,31 @@
+The checks of the requirement on the radiation bath and on the light's paths (requirement.py)
+   the expansion: matter share 0.304, closure radius 31.6 Hubble radii, Hubble radius 14.378 Gly; t_E = 6,000 yr
+
+1. Sources that would make the bath after space forms
+   starlight emitted over 6,000 yr against the extragalactic light of about 10 Gyr: 6e-07 of it
+   a bath released in proportion to the expansion rate, T0 E(z)^(1/4), at z = 1.7293: 3.47 K, against T0 (1 + z) = 7.44 K and the measured 7.5 K
+   a bath released in proportion to the expansion rate, T0 E(z)^(1/4), at z = 2.6896: 3.85 K, against T0 (1 + z) = 10.06 K and the measured 10.5 K
+
+2. The bath's geometry
+   carbon monoxide at z = 1.7293 in a field at T0 (1 + z) = 7.439 K: W = 1: 7.439 K, W = 0.01: 1.174 K, W = 0.0001: 0.594 K, W = 1e-06: 0.398 K
+   carbon monoxide at z = 2.6896 in a field at T0 (1 + z) = 10.056 K: W = 1: 10.056 K, W = 0.01: 1.284 K, W = 0.0001: 0.622 K, W = 1e-06: 0.410 K
+   light laid only within a tenth of the pole's path of the nucleation pole reaches an absorber along past rays near the
+   pole's direction:
+      z = 1.7293, a lead of 3.9e-14: half-angle 8.25e-04 rad, 1.7e-07 of the absorber's sky; carbon monoxide at 0.353 K against the measured 7.5 K
+      z = 1.7293, a lead of 1.0e-09: half-angle 7.32e-04 rad, 1.3e-07 of the absorber's sky; carbon monoxide at 0.347 K against the measured 7.5 K
+      z = 2.6896, a lead of 3.9e-14: half-angle 7.23e-04 rad, 1.3e-07 of the absorber's sky; carbon monoxide at 0.356 K against the measured 10.5 K
+      z = 2.6896, a lead of 1.0e-09: half-angle 6.43e-04 rad, 1e-07 of the absorber's sky; carbon monoxide at 0.351 K against the measured 10.5 K
+   a rich cluster, kT_e = 8.0 keV, y = 0.0001: the change of the bath's temperature for an isotropic bath, and for a beam along the
+   line of sight:
+         30 GHz:   -0.532 mK against  -13.524 mK
+        150 GHz:   -0.260 mK against   -6.121 mK
+        217 GHz:   -0.002 mK against   -4.456 mK
+        353 GHz:   +0.611 mK against   -2.795 mK
+
+3. A pattern on the creation front, seen without an opaque gas
+   coherence over 1 yr: l = 100: 0.999, l = 300: 0.995, l = 500: 0.989, l = 700: 0.981, l = 1100: 0.961, l = 2000: 0.903
+   coherence over 5 yr: l = 100: 0.989, l = 300: 0.937, l = 500: 0.866, l = 700: 0.789, l = 1100: 0.638, l = 2000: 0.365
+   check at l = 50, a growth of 0.02: the exact integral 0.6020, the flat-sky form 0.6019
+   check at l = 100, a growth of 0.01: the exact integral 0.6020, the flat-sky form 0.6019
+
+total time 4 s

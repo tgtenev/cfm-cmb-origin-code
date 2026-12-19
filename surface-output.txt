@@ -1,0 +1,46 @@
+The last-scattering surface, the ruler and the geometry of the seen sky (surface.py)
+   the paper's fit on the closed shell: h 0.68004, ombh2 0.02256, one species of 0.06 eV, the matter share 0.304; Hubble radius 4408.5 Mpc
+
+1. The surface
+   the optical depth reaches one at z* = 1089.4, 13945.4 Mpc or 3.163 Hubble radii away, where the light is at 2,972 K and the ionized share is 0.130, against 0.0037 in Saha equilibrium
+   half of the light last scattered beyond z = 1061.7, the central 68 percent between z = 959.6 and 1144.9, a comoving thickness of 38.1 Mpc
+   the seen age at the surface 5.50 yr; a photon there scatters once every 4.93e+04 yr; the recombination time 1 / (alpha_B n_e) is 1,617 yr
+   light reaching a scattering element at its seen age from an angle theta to the Earthward line set out c tau / (1 + cos theta) away: 2.75 ly toward Earth, 5.50 ly across, under 100 ly over 97.2% of the element's sky
+
+2. Gas laid in Saha equilibrium at the light's temperature, on the same expansion
+   optical depth one at z = 1290.5: sound horizon 129.46 Mpc against the measured angle times the distance, 145.29 Mpc (-10.9%)
+   median of last scattering at z = 1270.3: sound horizon 130.86 Mpc against the measured angle times the distance, 145.26 Mpc (-9.9%)
+
+3. The ruler of Eq. (4) and the sound at the surface
+   the drag epoch at z = 1060.2; CAMB's ruler r_d = 147.59 Mpc and r* = 144.98 Mpc at z*
+   Eq. (4) by quadrature: 147.62 Mpc with the gas's inertia, 166.07 Mpc for light alone (-11.1%)
+   the ruler's proper length at the surface: 441,453 ly; the sound speed there 0.4526 c (R = 0.628)
+   sound covers 5.6e-06 of it in the seen age and 1.0% in 10,000 years
+   free streaming in the seen age: k c t = 7.83e-05 on the ruler's scale, so a flow of 1e-4 c builds a quadrupole of order 8e-09
+
+4. The peaks of the lensed power
+   temperature: 220, 536, 813, 1127, 1422, 1726, 2011
+   E-mode polarization: 140, 395, 688, 990, 1298, 1607, 1919
+
+5. Free-streaming radiation
+   with none, the acoustic angle is 100 theta* = 1.17218, +12.6% against the measured 1.04110; with three species at the standard ratio, 1.04137
+   three species at the standard ratio hold 0.6913 of the photons' energy, which a background of gravitational waves holds at 0.912 of the photons' temperature
+
+6. Light laid at the surface's distance and aimed at Earth, and the drift of the pattern
+   a lead of xi = 3.9e-14: arrival 0.65 d, 0.00177 yr after closure (Eq. 2)
+   a lead of xi = 1.0e-09: arrival 16612.92 d, 45.5 yr after closure (Eq. 2)
+   arrival within one day for a lead below 6.0e-14
+   over 50 yr the surface recedes 50 ly of comoving distance, so the pattern at multipole 1,100 moves by 1.2e-06
+   over 6,000 yr the surface recedes 6,000 ly of comoving distance, so the pattern at multipole 1,100 moves by 0.00015
+
+7. The share of the hypersphere beyond Earth's horizon
+   Earth's horizon, c times the conformal time today: 14227.2 Mpc, 3.227 Hubble radii
+   closure radius 31.6 Hubble radii: half circumference 99.3 Hubble radii; the shell beyond the horizon 99.9774% of the hypersphere
+   closure radius 23.1 Hubble radii: half circumference 72.6 Hubble radii; the shell beyond the horizon 99.9424% of the hypersphere
+
+8. A pattern at rest in the fluid's depth, swept by the front
+   z = 0.38: the shell crosses the fluid at s = 28.0 c; a pattern in the depth is squeezed 28.0 times along the line of sight, and a scale-free seed shows 2.20e+04 times the power along it that it shows across it
+   z = 0.61: the shell crosses the fluid at s = 27.5 c; a pattern in the depth is squeezed 27.5 times along the line of sight, and a scale-free seed shows 2.08e+04 times the power along it that it shows across it
+   z = 0.66, the least: the shell crosses the fluid at s = 27.5 c; a pattern in the depth is squeezed 27.5 times along the line of sight, and a scale-free seed shows 2.08e+04 times the power along it that it shows across it
+
+total time 0 s

@@ -1,0 +1,16 @@
+Where the lensing of the microwave background comes from (lensing_depth.py)
+   the surface at z* = 1089.4, 13945.4 Mpc away, 3.163 Hubble radii; Earth's horizon 3.227 Hubble radii
+
+1. The shares of the lensing power at L = 200 by redshift
+   from beyond z = 1: 81.5%
+   from beyond z = 2.3: 49.1%
+   from beyond z = 5: 22.9%
+   from beyond z = 10: 9.4%
+
+2. The power over L = 40 to 400 for a source nearer or farther than the surface, and the fitted amplitude's change
+   a source 0.06 Hubble radii farther: power 1.035 of the surface's; a fitted power amplitude changes by -3.4%, the field's amplitude by -1.7%
+   a source 0.10 Hubble radii nearer: power 0.942 of the surface's; a fitted power amplitude changes by +6.1%, the field's amplitude by +3.0%
+   a source 0.22 Hubble radii nearer: power 0.874 of the surface's; a fitted power amplitude changes by +14.4%, the field's amplitude by +6.9%
+   a source 0.47 Hubble radii nearer: power 0.739 of the surface's; a fitted power amplitude changes by +35.3%, the field's amplitude by +16.3%
+
+total time 2 s

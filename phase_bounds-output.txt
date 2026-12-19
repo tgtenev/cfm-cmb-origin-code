@@ -1,0 +1,34 @@
+The band powers' bounds on a scatter of the waves' phases and of the ruler (phase_bounds.py)
+   the paper's fit refitted in this machinery: chi^2 with priors 588.01 (h 0.68007, baryons 0.02256, tilt -0.0299); the peaks' spacing l_A = 301.7; the sound horizon at the surface r* = 144.98 Mpc
+
+(a) every wave's phase scattered by one angle sigma (the power convolved in the multipole):
+      a width of  2.0 in the multipole, sigma = 0.021 rad: chi^2   -1.10 refitted (h 0.68008, baryons 0.02257, tilt -0.0299)
+      a width of  4.0 in the multipole, sigma = 0.042 rad: chi^2   -3.72 refitted (h 0.68015, baryons 0.02258, tilt -0.0298)
+      a width of  6.0 in the multipole, sigma = 0.062 rad: chi^2   -5.91 refitted (h 0.68024, baryons 0.02260, tilt -0.0297)
+      a width of  8.0 in the multipole, sigma = 0.083 rad: chi^2   -4.47 refitted (h 0.68039, baryons 0.02263, tilt -0.0296)
+      a width of 10.0 in the multipole, sigma = 0.104 rad: chi^2   +4.89 refitted (h 0.68055, baryons 0.02266, tilt -0.0294)
+      a width of 12.0 in the multipole, sigma = 0.125 rad: chi^2  +27.53 refitted (h 0.68077, baryons 0.02270, tilt -0.0291)
+      least chi^2 at sigma = 0.0677 rad (-6.04 against none); chi^2 rises by 3.84 above its least at sigma = 0.0910 rad, 1.45% of a cycle
+
+(b) the ruler scattered from wave to wave by the fraction epsilon (the power convolved in the logarithm of the multipole):
+      epsilon = 0.0020, 0.29 Mpc of r*: chi^2   -0.99 refitted (h 0.68009, baryons 0.02257, tilt -0.0298)
+      epsilon = 0.0040, 0.58 Mpc of r*: chi^2   -3.53 refitted (h 0.68013, baryons 0.02257, tilt -0.0298)
+      epsilon = 0.0060, 0.87 Mpc of r*: chi^2   -6.84 refitted (h 0.68021, baryons 0.02259, tilt -0.0296)
+      epsilon = 0.0080, 1.16 Mpc of r*: chi^2   -9.53 refitted (h 0.68032, baryons 0.02261, tilt -0.0294)
+      epsilon = 0.0100, 1.45 Mpc of r*: chi^2   -9.75 refitted (h 0.68046, baryons 0.02263, tilt -0.0292)
+      epsilon = 0.0130, 1.88 Mpc of r*: chi^2   -0.40 refitted (h 0.68071, baryons 0.02267, tilt -0.0289)
+      least chi^2 at epsilon = 0.0092 (-10.10 against none); chi^2 rises by 3.84 above its least at epsilon = 0.0117, 1.70 Mpc of 145.0 Mpc
+
+(c) the phase scatter with the lensing power scaled by A_L, refitted; chi^2 against no scatter at A_L = 1:
+      A_L = 1.0: +0.00 at sigma = 0.000 rad, -2.31 at sigma = 0.031 rad, -5.91 at sigma = 0.062 rad, -1.10 at sigma = 0.094 rad
+      A_L = 1.1: -8.46 at sigma = 0.000 rad, -9.64 at sigma = 0.031 rad, -9.92 at sigma = 0.062 rad, +0.29 at sigma = 0.094 rad
+      A_L = 1.2: -9.90 at sigma = 0.000 rad, -10.02 at sigma = 0.031 rad, -7.13 at sigma = 0.062 rad, +8.18 at sigma = 0.094 rad
+      A_L = 1.3: -4.87 at sigma = 0.000 rad, -3.98 at sigma = 0.031 rad, +1.89 at sigma = 0.062 rad, +22.06 at sigma = 0.094 rad
+
+(d) the ruler's scatter with the lensing power scaled by A_L, refitted; chi^2 against no scatter at A_L = 1:
+      A_L = 1.0: +0.00 at epsilon = 0.000, -3.53 at epsilon = 0.004, -9.53 at epsilon = 0.008, -5.25 at epsilon = 0.012
+      A_L = 1.1: -8.46 at epsilon = 0.000, -9.70 at epsilon = 0.004, -9.12 at epsilon = 0.008, +5.40 at epsilon = 0.012
+      A_L = 1.2: -9.90 at epsilon = 0.000, -9.00 at epsilon = 0.004, -2.26 at epsilon = 0.008, +21.81 at epsilon = 0.012
+      A_L = 1.3: -4.87 at epsilon = 0.000, -1.97 at epsilon = 0.004, +10.50 at epsilon = 0.008, +43.48 at epsilon = 0.012
+
+total time 772 s

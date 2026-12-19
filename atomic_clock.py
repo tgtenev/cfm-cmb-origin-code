@@ -15,7 +15,9 @@ expansion that CAMB computes for that fit on the closed shell:
      last-scattering surface into the surface's seen age, 6,000 years over 1 + z*.
   3. The spans of the recombination along the trajectory, from hydrogen 99 percent ionized to the late half-peak of the
      visibility, and the times of the surface and of today.
-  4. The trajectory 6,000 years after its beginning: its redshift and the light's temperature there.
+  4. The times along the trajectory: its redshift and the light's temperature 6,000 years after its beginning, its time
+     at the redshifts of the first stars in standard cosmology, and at the Bullet Cluster's redshift, with the age at
+     which Earth sees that system and the distance that its galaxies cross in that time.
 
 Inputs: none. Output: atomic_clock-output.txt.
 Command, from the repository root (under a minute):  python atomic_clock.py
@@ -156,10 +158,16 @@ def main():
     P(f"   from hydrogen 99 percent ionized to the visibility's late half-peak: {t_late - t99:,.0f} yr")
 
     P('')
-    P('4. The trajectory 6,000 years after its beginning')
+    P('4. The times along the trajectory')
     lz = brentq(lambda u: tr.t(math.expm1(u)) - SPAN, math.log(1.0e3), math.log(1.0e6), xtol=1e-10)
     z6 = math.expm1(lz)
-    P(f'   1 + z = {1.0 + z6:,.0f}, where the light is at {cm.T0 * (1.0 + z6):,.0f} K')
+    P(f'   6,000 years after its beginning: 1 + z = {1.0 + z6:,.0f}, where the light is at {cm.T0 * (1.0 + z6):,.0f} K')
+    P(f'   at z = 30 and z = 20, where the first stars form in standard cosmology: {tr.t(30.0) / 1e6:.0f} and {tr.t(20.0) / 1e6:.0f} Myr')
+    zb = 0.296
+    seen_b = SPAN / (1.0 + zb)
+    pc = [v * 1.0e3 * seen_b * 3.15576e7 / 3.0856775814913673e16 for v in (1000.0, 3000.0)]
+    P(f'   the Bullet Cluster, z = {zb}: the trajectory reaches it {tr.t(zb) / 1e9:.2f} Gyr after its beginning; Earth sees it at an age of '
+      f'{seen_b:,.0f} yr, in which galaxies at 1,000 to 3,000 km/s cross {pc[0]:.1f} to {pc[1]:.1f} pc')
     P('')
     P(f'total time {P.elapsed():.0f} s')
 

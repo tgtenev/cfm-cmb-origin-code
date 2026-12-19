@@ -1,0 +1,31 @@
+The bound that the Lyman-alpha forest sets on an initialization at rest (forest_bound.py)
+   the paper's fit in the flat form of the radiation era: h = 0.68004, ombh2 0.02256, early matter 0.13994, N_eff = 3.044 massless; 64 moments of the free-streaming radiation; the surface at 281.8 Mpc of conformal time
+
+1. Checks
+   the reference solution's cold mass at the surface, this solver over CAMB, by wavenumber per Mpc: 0.01: 1.0001, 0.05: 0.9995, 0.2: 0.9998, 1: 0.9999, 3: 1.0000, 6.8: 1.0001, 15: 1.0002
+   (the solver leaves out photon diffusion and the gas's release from the light)
+   the energy constraint along a run from 0.1225 Mpc to the surface at 6.80 per Mpc, s = 0: residual below 1.9e-07 of its largest term
+   the energy constraint along a run from 0.0952 Mpc to the surface at 6.80 per Mpc, s = 1: residual below 2.5e-06 of its largest term
+
+2. The cold mass's amplitude at the surface over the reference solution's
+   s = 0: from +1.000 to +29.501 on the grid
+   s = 1: from +1.000 to +199.777 on the grid
+   a mixed start run directly against the mixture of the table: 20 per Mpc at 0.1 Mpc, s = 0.5: 1.350 against 1.349;  40 per Mpc at 0.17 Mpc, s = 0.25: 3.232 against 3.234;  10 per Mpc at 0.25 Mpc, s = 0.75: 1.651 against 1.652
+
+3. The forest's stand-in at z = 4.6
+   the well-measured scales, 0.063, 0.079, 0.1 s/km, at 5.62, 7.05, 8.92 per Mpc; the filter at 15 per Mpc, beta = 1
+   the excess that they admit, that of white noise at f_iso = 0.0078: 64.6%
+
+4. The latest initialization that the well-measured scales admit, by the share s in the timing
+   s = 0: tau_s = 0.2501 Mpc, 80.4 days after the beginning; 1 + z = 1.85e+06, the light at 5.05e+06 K, 435 eV; the expansion rate 3.27e+10 times today's, an e-folding time of 160.8 days
+   s = 0.25: tau_s = 0.1927 Mpc, 47.7 days after the beginning; 1 + z = 2.4e+06, the light at 6.55e+06 K, 565 eV; the expansion rate 5.5e+10 times today's, an e-folding time of 95.4 days
+   s = 0.5: tau_s = 0.1653 Mpc, 35.1 days after the beginning; 1 + z = 2.8e+06, the light at 7.64e+06 K, 658 eV; the expansion rate 7.48e+10 times today's, an e-folding time of 70.2 days
+   s = 0.75: tau_s = 0.1483 Mpc, 28.3 days after the beginning; 1 + z = 3.13e+06, the light at 8.52e+06 K, 734 eV; the expansion rate 9.29e+10 times today's, an e-folding time of 56.5 days
+   s = 1: tau_s = 0.1363 Mpc, 23.9 days after the beginning; 1 + z = 3.4e+06, the light at 9.27e+06 K, 798 eV; the expansion rate 1.1e+11 times today's, an e-folding time of 47.8 days
+   across the family: initialization no later than 23.9 to 80.4 days, and a rate of at least 3.27e+10 to 1.1e+11 times today's
+
+5. The light's amplitude at multipole 2,500 against the reference solution's, at those initializations
+   s = 0: k tau_s = 0.0448, the amplitude departs by +0.0294%
+   s = 1: k tau_s = 0.0244, the amplitude departs by -0.0009%
+
+total time 141 s
