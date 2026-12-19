@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "Code for \"The Microwave Background and the Galaxies' Acoustic Ruler as One Created Initial State on a Young Cosmic Timeline\"",
+  "creators": [
+    {
+      "name": "Tenev, Tichomir G.",
+      "affiliation": "Independent Scholar",
+      "orcid": "0000-0003-2778-6157"
+    }
+  ],
+  "description": "The code and the outputs behind the paper by T. G. Tenev, \"The Microwave Background and the Galaxies' Acoustic Ruler as One Created Initial State on a Young Cosmic Timeline\": the fits of the growing-mode reference solution to the Planck 2018 band powers on a closed shell, the acoustic ruler against the DESI DR2 distances, the closure radius, the light elements, the lensing and shear, the bound from the Lyman-alpha forest and the structures that the curvature perturbation binds. The public data are fetched from their sources and checked against their checksums.",
+  "license": "mit",
+  "keywords": [
+    "Cosmic Fabric Model",
+    "cosmic microwave background",
+    "baryon acoustic oscillations",
+    "Planck 2018",
+    "DESI",
+    "young-universe cosmology"
+  ],
+  "language": "eng"
+}

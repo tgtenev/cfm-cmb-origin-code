@@ -1,0 +1,65 @@
+The closure radius that the band powers and the acoustic distances admit (closure_radius_scan.py)
+
+The band powers with the thirteen acoustic distances on the closed shell, one species of 0.06 eV, the matter share free
+   R_c = 4 R_H, Omega_K = -0.06250
+      chi^2 = 1360.61 on 613 band powers (TT 534.0, TE 505.2, EE 372.5, each with its own block), priors 0.96 (calibration) + 9.18 (optical depth), total of all terms 3705.50
+      h 0.57158 +- 0.00189, ombh2 0.02470 +- 0.00016, ns 1.07277 +- 0.00425, logA 3.00148 +- 0.01459, tau 0.07521 +- 0.00683, om 0.33725 +- 0.00438, A 1.00245 +- 0.00249
+      H0 = 57.16 km/s/Mpc, matter share 0.3373, 100 theta* = 1.04653, z* = 1084.2, redshift of equal energy 2618, baryons per photon 6.754e-10
+      acoustic ruler: computed h r_d = 88.42 Mpc (r_d = 154.69 Mpc); the thirteen acoustic distances at this matter share measure 100.19 +- 0.28 Mpc with the ruler free (chi^2 24.0); difference -11.75%, -42.4 of its error; the distances with the computed ruler give chi^2 2334.7
+      the 398 polarization band powers: 877.7; dark sessile mass over baryons 3.434; tilt +0.0728 +- 0.0043; CAMB runs 106, time so far 83 s
+   R_c = 10 R_H, Omega_K = -0.01000
+      chi^2 = 644.05 on 613 band powers (TT 234.1, TE 202.3, EE 212.3, each with its own block), priors 0.26 (calibration) + 2.22 (optical depth), total of all terms 698.39
+      h 0.67234 +- 0.00282, ombh2 0.02312 +- 0.00013, ns 0.99178 +- 0.00348, logA 3.04033 +- 0.01447, tau 0.06444 +- 0.00678, om 0.29438 +- 0.00375, A 1.00127 +- 0.00249
+      H0 = 67.23 km/s/Mpc, matter share 0.2944, 100 theta* = 1.04243, z* = 1088.0, redshift of equal energy 3165, baryons per photon 6.322e-10
+      acoustic ruler: computed h r_d = 100.29 Mpc (r_d = 149.17 Mpc); the thirteen acoustic distances at this matter share measure 102.07 +- 0.28 Mpc with the ruler free (chi^2 11.0); difference -1.74%, -6.3 of its error; the distances with the computed ruler give chi^2 51.8
+      the 398 polarization band powers: 414.6; dark sessile mass over baryons 4.727; tilt -0.0082 +- 0.0035; CAMB runs 48, time so far 96 s
+   R_c = 15 R_H, Omega_K = -0.00444
+      chi^2 = 604.00 on 613 band powers (TT 216.7, TE 188.2, EE 202.8, each with its own block), priors 0.16 (calibration) + 1.33 (optical depth), total of all terms 627.15
+      h 0.67927 +- 0.00293, ombh2 0.02280 +- 0.00013, ns 0.97950 +- 0.00341, logA 3.04592 +- 0.01444, tau 0.06207 +- 0.00677, om 0.29741 +- 0.00378, A 1.00100 +- 0.00249
+      H0 = 67.93 km/s/Mpc, matter share 0.2974, 100 theta* = 1.04185, z* = 1088.8, redshift of equal energy 3265, baryons per photon 6.233e-10
+      acoustic ruler: computed h r_d = 100.73 Mpc (r_d = 148.29 Mpc); the thirteen acoustic distances at this matter share measure 101.67 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.92%, -3.3 of its error; the distances with the computed ruler give chi^2 21.7
+      the 398 polarization band powers: 391.0; dark sessile mass over baryons 4.991; tilt -0.0205 +- 0.0034; CAMB runs 55, time so far 109 s
+   R_c = 20 R_H, Omega_K = -0.00250
+      chi^2 = 595.40 on 613 band powers (TT 212.7, TE 186.1, EE 200.6, each with its own block), priors 0.13 (calibration) + 1.07 (optical depth), total of all terms 612.42
+      h 0.68157 +- 0.00296, ombh2 0.02268 +- 0.00013, ns 0.97528 +- 0.00340, logA 3.04796 +- 0.01443, tau 0.06126 +- 0.00676, om 0.29862 +- 0.00379, A 1.00090 +- 0.00249
+      H0 = 68.16 km/s/Mpc, matter share 0.2986, 100 theta* = 1.04165, z* = 1089.1, redshift of equal energy 3300, baryons per photon 6.201e-10
+      acoustic ruler: computed h r_d = 100.87 Mpc (r_d = 147.99 Mpc); the thirteen acoustic distances at this matter share measure 101.52 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.64%, -2.3 of its error; the distances with the computed ruler give chi^2 15.8
+      the 398 polarization band powers: 386.7; dark sessile mass over baryons 5.088; tilt -0.0247 +- 0.0034; CAMB runs 50, time so far 122 s
+   R_c = 31.6 R_H, Omega_K = -0.00100
+      chi^2 = 589.62 on 613 band powers (TT 209.8, TE 184.9, EE 199.0, each with its own block), priors 0.11 (calibration) + 0.88 (optical depth), total of all terms 603.76
+      h 0.68300 +- 0.00296, ombh2 0.02259 +- 0.00013, ns 0.97192 +- 0.00340, logA 3.04955 +- 0.01443, tau 0.06055 +- 0.00676, om 0.30004 +- 0.00378, A 1.00082 +- 0.00249
+      H0 = 68.30 km/s/Mpc, matter share 0.3000, 100 theta* = 1.04149, z* = 1089.3, redshift of equal energy 3330, baryons per photon 6.177e-10
+      acoustic ruler: computed h r_d = 100.90 Mpc (r_d = 147.73 Mpc); the thirteen acoustic distances at this matter share measure 101.36 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.46%, -1.7 of its error; the distances with the computed ruler give chi^2 13.2
+      the 398 polarization band powers: 383.9; dark sessile mass over baryons 5.167; tilt -0.0281 +- 0.0034; CAMB runs 46, time so far 133 s
+   R_c = 50 R_H, Omega_K = -0.00040
+      chi^2 = 588.58 on 613 band powers (TT 209.5, TE 184.8, EE 198.6, each with its own block), priors 0.10 (calibration) + 0.83 (optical depth), total of all terms 601.73
+      h 0.68374 +- 0.00298, ombh2 0.02256 +- 0.00013, ns 0.97064 +- 0.00337, logA 3.05031 +- 0.01442, tau 0.06036 +- 0.00676, om 0.30038 +- 0.00380, A 1.00080 +- 0.00249
+      H0 = 68.37 km/s/Mpc, matter share 0.3004, 100 theta* = 1.04142, z* = 1089.4, redshift of equal energy 3341, baryons per photon 6.168e-10
+      acoustic ruler: computed h r_d = 100.94 Mpc (r_d = 147.63 Mpc); the thirteen acoustic distances at this matter share measure 101.32 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.37%, -1.3 of its error; the distances with the computed ruler give chi^2 12.2
+      the 398 polarization band powers: 383.3; dark sessile mass over baryons 5.197; tilt -0.0294 +- 0.0034; CAMB runs 49, time so far 146 s
+   R_c = 100 R_H, Omega_K = -0.00010
+      chi^2 = 587.91 on 613 band powers (TT 209.1, TE 184.7, EE 198.4, each with its own block), priors 0.10 (calibration) + 0.79 (optical depth), total of all terms 600.50
+      h 0.68429 +- 0.00301, ombh2 0.02254 +- 0.00013, ns 0.97009 +- 0.00335, logA 3.05050 +- 0.01442, tau 0.06021 +- 0.00676, om 0.30030 +- 0.00381, A 1.00078 +- 0.00249
+      H0 = 68.43 km/s/Mpc, matter share 0.3003, 100 theta* = 1.04140, z* = 1089.4, redshift of equal energy 3346, baryons per photon 6.164e-10
+      acoustic ruler: computed h r_d = 101.00 Mpc (r_d = 147.59 Mpc); the thirteen acoustic distances at this matter share measure 101.32 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.32%, -1.1 of its error; the distances with the computed ruler give chi^2 11.7
+      the 398 polarization band powers: 383.1; dark sessile mass over baryons 5.209; tilt -0.0299 +- 0.0033; CAMB runs 46, time so far 157 s
+   flat, Omega_K = 0.00000
+      chi^2 = 587.12 on 613 band powers (TT 208.5, TE 184.6, EE 198.3, each with its own block), priors 0.09 (calibration) + 0.76 (optical depth), total of all terms 599.78
+      h 0.68411 +- 0.00300, ombh2 0.02253 +- 0.00013, ns 0.96975 +- 0.00335, logA 3.05061 +- 0.01442, tau 0.06011 +- 0.00675, om 0.30076 +- 0.00382, A 1.00077 +- 0.00249
+      H0 = 68.41 km/s/Mpc, matter share 0.3008, 100 theta* = 1.04138, z* = 1089.5, redshift of equal energy 3349, baryons per photon 6.161e-10
+      acoustic ruler: computed h r_d = 100.95 Mpc (r_d = 147.57 Mpc); the thirteen acoustic distances at this matter share measure 101.28 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.33%, -1.2 of its error; the distances with the computed ruler give chi^2 11.8
+      the 398 polarization band powers: 382.9; dark sessile mass over baryons 5.218; tilt -0.0302 +- 0.0034; CAMB runs 46, time so far 167 s
+   summary: total of all terms, its rise above the best of the scan, band powers, distances, matter share, H0, ruler
+   R_c = 4 R_H      total  3705.50  rise +3105.72  band powers  1360.61  distances  2334.7  matter share 0.3373  H0 57.16  h r_d 88.42 Mpc
+   R_c = 10 R_H     total   698.39  rise   +98.61  band powers   644.05  distances    51.8  matter share 0.2944  H0 67.23  h r_d 100.29 Mpc
+   R_c = 15 R_H     total   627.15  rise   +27.37  band powers   604.00  distances    21.7  matter share 0.2974  H0 67.93  h r_d 100.73 Mpc
+   R_c = 20 R_H     total   612.42  rise   +12.64  band powers   595.40  distances    15.8  matter share 0.2986  H0 68.16  h r_d 100.87 Mpc
+   R_c = 31.6 R_H   total   603.76  rise    +3.98  band powers   589.62  distances    13.2  matter share 0.3000  H0 68.30  h r_d 100.90 Mpc
+   R_c = 50 R_H     total   601.73  rise    +1.95  band powers   588.58  distances    12.2  matter share 0.3004  H0 68.37  h r_d 100.94 Mpc
+   R_c = 100 R_H    total   600.50  rise    +0.72  band powers   587.91  distances    11.7  matter share 0.3003  H0 68.43  h r_d 101.00 Mpc
+   flat             total   599.78  rise    +0.00  band powers   587.12  distances    11.8  matter share 0.3008  H0 68.41  h r_d 100.95 Mpc
+   the one-sided 95 percent level, a rise of 2.71: R_c = 40.0 R_H
+   three standard deviations, a rise of 9: R_c = 23.1 R_H
+   the reference radius: rise +3.98, 2.0 standard deviations from the best of the scan; the band powers fall by 1.04 from the reference radius to 50 R_H
+
+total time 167 s

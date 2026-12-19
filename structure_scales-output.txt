@@ -1,0 +1,25 @@
+The structures that the curvature perturbation binds (structure_scales.py)
+
+1. Table 5: the largest regions that have stopped growing with the fabric today, in linear theory
+   linear rms contrast of the matter today within a sphere of 8 Mpc/h: 0.805
+   amplitude of the curvature perturbation per logarithmic interval: 4.60e-05
+   f =  0.1: radius     0.004 Mpc, mass 1.14e+04 solar masses, internal speed      0.3 km/s
+   f =  0.3: radius     0.613 Mpc, mass 3.76e+10 solar masses, internal speed     38.5 km/s
+   f =  1.0: radius     8.450 Mpc, mass 9.86e+13 solar masses, internal speed    531.3 km/s
+   f =  3.0: radius    35.293 Mpc, mass 7.18e+15 solar masses, internal speed   2219.1 km/s
+   f = 10.0: radius   107.652 Mpc, mass 2.04e+17 solar masses, internal speed   6768.9 km/s
+
+2. The binding that the baryons of a system supply
+   with 5.36 parts of dark mass to one of baryons (the cosmic proportion): the baryons alone supply 0.157 of the binding, so gas at the temperature of the whole would be 6.36 times too hot for them
+   with 6.6 parts of dark mass to one of baryons (the systems above the mass threshold): the baryons alone supply 0.132 of the binding, so gas at the temperature of the whole would be 7.60 times too hot for them
+   gas at 1,000 km/s moves 6.1 pc in 6,000 yr
+
+3. The photons of the created bath per baryon
+   baryons per photon 6.179e-10, so 1.62e+09 photons to each baryon
+
+4. Close passages of stars near the Sun, for an amplitude f times the measured one
+   f =  0.1: a star passes within 100 AU of a given star once every 1.0e+15 yr
+   f =  1.0: a star passes within 100 AU of a given star once every 3.3e+11 yr
+   f = 10.0: a star passes within 100 AU of a given star once every 1.0e+08 yr
+
+total time 27 s

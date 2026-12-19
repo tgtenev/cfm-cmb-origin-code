@@ -1,0 +1,81 @@
+The fits of the growing-mode reference solution to the band powers of Planck 2018 (band_power_fits.py)
+
+1. Known answers
+   Plik lite at the release's reference spectrum: chi^2 = 582.6696 against the release's 582.6696
+   the standard flat model with six parameters, one neutrino of 0.06 eV, N_eff = 3.046
+      chi^2 = 582.66 on 613 band powers (TT 204.8, TE 187.0, EE 196.8, each with its own block), priors 0.04 (calibration) + 0.31 (optical depth), total of all terms 583.01
+      ombh2 0.02234 +- 0.00015, omch2 0.12062 +- 0.00136, theta 1.04081 +- 0.00031, ns 0.96282 +- 0.00437, logA 3.05313 +- 0.01440, tau 0.05792 +- 0.00681, A 1.00050 +- 0.00249
+      H0 = 67.09 km/s/Mpc, matter share 0.3191, 100 theta* = 1.04103, z* = 1090.0, redshift of equal energy 3416, baryons per photon 6.108e-10
+      acoustic ruler: computed h r_d = 98.59 Mpc (r_d = 146.96 Mpc); the thirteen acoustic distances at this matter share measure 99.89 +- 0.28 Mpc with the ruler free (chi^2 16.1); difference -1.30%, -4.7 of its error; the distances with the computed ruler give chi^2 38.8
+      CAMB runs 31, time so far 7 s
+
+2. The fits on the closed shell of 31.6 Hubble radii
+   every free-streaming species massless:
+   massless, the matter share held at 0.304
+      chi^2 = 583.11 on 613 band powers (TT 205.8, TE 184.9, EE 197.4, each with its own block), priors 0.06 (calibration) + 0.50 (optical depth), total of all terms 583.67
+      h 0.68077 +- 0.00068, ombh2 0.02249 +- 0.00011, ns 0.96795 +- 0.00298, logA 3.05018 +- 0.01439, tau 0.05896 +- 0.00672, A 1.00062 +- 0.00249
+      H0 = 68.08 km/s/Mpc, matter share 0.3040, 100 theta* = 1.04127, z* = 1089.6, redshift of equal energy 3368, baryons per photon 6.150e-10
+      acoustic ruler: computed h r_d = 100.34 Mpc (r_d = 147.40 Mpc); the thirteen acoustic distances at this matter share measure 101.03 +- 0.28 Mpc with the ruler free (chi^2 10.8); difference -0.68%, -2.4 of its error; the distances with the computed ruler give chi^2 16.9
+      the 398 polarization band powers: 382.4; dark sessile mass over baryons 5.263; tilt -0.0321 +- 0.0030; CAMB runs 27, time so far 11 s
+   massless, the matter share free
+      chi^2 = 581.26 on 613 band powers (TT 204.1, TE 186.6, EE 196.7, each with its own block), priors 0.03 (calibration) + 0.26 (optical depth), total of all terms 581.55
+      h 0.67239 +- 0.00510, ombh2 0.02236 +- 0.00014, ns 0.96335 +- 0.00433, logA 3.05156 +- 0.01439, tau 0.05754 +- 0.00677, om 0.31553 +- 0.00709, A 1.00045 +- 0.00249
+      H0 = 67.24 km/s/Mpc, matter share 0.3155, 100 theta* = 1.04106, z* = 1089.9, redshift of equal energy 3410, baryons per photon 6.115e-10
+      acoustic ruler: computed h r_d = 98.87 Mpc (r_d = 147.04 Mpc); the thirteen acoustic distances at this matter share measure 100.16 +- 0.28 Mpc with the ruler free (chi^2 14.4); difference -1.28%, -4.6 of its error; the distances with the computed ruler give chi^2 36.4
+      the 398 polarization band powers: 383.3; dark sessile mass over baryons 5.379; tilt -0.0367 +- 0.0043; CAMB runs 104, time so far 31 s
+   one free-streaming species of 0.06 eV:
+   the paper's fit: one species of 0.06 eV, the matter share held at 0.304
+      chi^2 = 587.13 on 613 band powers (TT 208.6, TE 184.8, EE 198.2, each with its own block), priors 0.09 (calibration) + 0.77 (optical depth), total of all terms 587.99
+      h 0.68004 +- 0.00068, ombh2 0.02256 +- 0.00011, ns 0.97020 +- 0.00297, logA 3.05029 +- 0.01441, tau 0.06014 +- 0.00673, A 1.00077 +- 0.00249
+      H0 = 68.00 km/s/Mpc, matter share 0.3040, 100 theta* = 1.04137, z* = 1089.4, redshift of equal energy 3345, baryons per photon 6.168e-10
+      acoustic ruler: computed h r_d = 100.37 Mpc (r_d = 147.59 Mpc); the thirteen acoustic distances at this matter share measure 101.03 +- 0.28 Mpc with the ruler free (chi^2 10.8); difference -0.66%, -2.4 of its error; the distances with the computed ruler give chi^2 16.5
+      the 398 polarization band powers: 383.0; dark sessile mass over baryons 5.204; tilt -0.0298 +- 0.0030; CAMB runs 40, time so far 41 s
+   one species of 0.06 eV, the matter share free
+      chi^2 = 582.42 on 613 band powers (TT 204.8, TE 186.9, EE 196.7, each with its own block), priors 0.04 (calibration) + 0.30 (optical depth), total of all terms 582.76
+      h 0.66649 +- 0.00567, ombh2 0.02234 +- 0.00015, ns 0.96276 +- 0.00440, logA 3.05250 +- 0.01440, tau 0.05784 +- 0.00679, om 0.32291 +- 0.00817, A 1.00049 +- 0.00249
+      H0 = 66.65 km/s/Mpc, matter share 0.3229, 100 theta* = 1.04105, z* = 1090.0, redshift of equal energy 3413, baryons per photon 6.108e-10
+      acoustic ruler: computed h r_d = 97.99 Mpc (r_d = 147.02 Mpc); the thirteen acoustic distances at this matter share measure 99.61 +- 0.28 Mpc with the ruler free (chi^2 18.2); difference -1.63%, -5.9 of its error; the distances with the computed ruler give chi^2 54.2
+      the 398 polarization band powers: 383.7; dark sessile mass over baryons 5.392; tilt -0.0372 +- 0.0044; CAMB runs 46, time so far 52 s
+   one species of 0.06 eV, the band powers fitted with the thirteen acoustic distances, the ruler computed
+      chi^2 = 589.34 on 613 band powers (TT 209.6, TE 184.9, EE 199.0, each with its own block), priors 0.11 (calibration) + 0.84 (optical depth), total of all terms 603.40
+      h 0.68267 +- 0.00297, ombh2 0.02258 +- 0.00013, ns 0.97167 +- 0.00340, logA 3.04944 +- 0.01442, tau 0.06040 +- 0.00676, om 0.30045 +- 0.00379, A 1.00081 +- 0.00249
+      H0 = 68.27 km/s/Mpc, matter share 0.3005, 100 theta* = 1.04148, z* = 1089.3, redshift of equal energy 3331, baryons per photon 6.175e-10
+      acoustic ruler: computed h r_d = 100.84 Mpc (r_d = 147.72 Mpc); the thirteen acoustic distances at this matter share measure 101.30 +- 0.28 Mpc with the ruler free (chi^2 10.4); difference -0.45%, -1.6 of its error; the distances with the computed ruler give chi^2 13.1
+      the 398 polarization band powers: 383.9; dark sessile mass over baryons 5.172; tilt -0.0283 +- 0.0034; CAMB runs 50, time so far 65 s
+   as the paper's fit, with the amount of free-streaming radiation free
+      chi^2 = 586.86 on 613 band powers (TT 208.2, TE 185.1, EE 198.4, each with its own block), priors 0.09 (calibration) + 0.74 (optical depth), total of all terms 587.70
+      h 0.68421 +- 0.00801, ombh2 0.02259 +- 0.00013, ns 0.97219 +- 0.00474, logA 3.05404 +- 0.01608, tau 0.06004 +- 0.00673, nnu 3.13570 +- 0.17627, A 1.00076 +- 0.00249
+      H0 = 68.42 km/s/Mpc, matter share 0.3040, 100 theta* = 1.04111, z* = 1089.6, redshift of equal energy 3345, baryons per photon 6.177e-10
+      acoustic ruler: computed h r_d = 100.34 Mpc (r_d = 146.65 Mpc); the thirteen acoustic distances at this matter share measure 101.03 +- 0.28 Mpc with the ruler free (chi^2 10.8); difference -0.69%, -2.5 of its error; the distances with the computed ruler give chi^2 17.1
+      the 398 polarization band powers: 383.4; dark sessile mass over baryons 5.271; tilt -0.0278 +- 0.0047; CAMB runs 61, time so far 80 s
+      free-streaming radiation at 0.712 +- 0.040 of the photons' energy (N_eff = 3.14 +- 0.18), against the 0.691 of three species at the standard ratio
+   differences on the 613 band powers
+      the paper's fit less the standard model's 582.66: +4.47, with one free parameter fewer
+      the matter share free less the standard model: -0.24, at equal numbers of free parameters
+      the species' mass at the held matter share: +4.02; with the matter share free: +1.16
+      holding the matter share at 0.304 with the massive species: +4.71
+      matter share free: matter share 0.3229 +- 0.0082, +1.7 standard deviations from the 0.304 +- 0.008 of the adopted expansion history
+      with the acoustic distances: matter share 0.3005 +- 0.0038, -0.4 standard deviations from the 0.304 +- 0.008 of the adopted expansion history
+      with the acoustic distances: they cost 13.1 on 13 points with the computed ruler; the band powers rise by +6.92 from the fit with the matter share free
+      the paper's fit: Hubble constant 68.00 +- 0.07 km/s/Mpc, baryons 0.02256 +- 0.00011, amplitude per logarithmic interval 4.596e-05, optical depth 0.060
+      dark sessile mass over baryons, the paper's fit: 5.204 +- 0.022; the cosmic proportion 5.36 lies +7.2 of that error away; with the held matter share's own error of 0.008 included, +- 0.165, and 5.36 lies +0.9 of it away
+      dark sessile mass over baryons, the matter share free: 5.392 +- 0.084; the cosmic proportion 5.36 lies -0.4 of that error away
+
+3. The light elements at the baryons of the paper's fit
+   baryons 0.02256 +- 0.00011 of the critical density at h = 1, 6.168e-10 per photon
+   measured: helium by mass 0.2453 +- 0.0034, deuterium to hydrogen (2.527 +- 0.030)e-5
+   PRIMAT_Yp_DH_ErrorMC_2024.dat: helium by mass 0.2471 (+0.5 of the measured error), deuterium to hydrogen 2.413e-5 (-4.5 percent, -3.8 of the measured error)
+   PArthENoPE_880.2_standard.dat: helium by mass 0.2468 (+0.4 of the measured error), deuterium to hydrogen 2.552e-5 (+1.0 percent, +0.8 of the measured error)
+   PArthENoPE_880.2_marcucci.dat: helium by mass 0.2468 (+0.4 of the measured error), deuterium to hydrogen 2.418e-5 (-4.3 percent, -3.6 of the measured error)
+
+4. The last-scattering surface and the times of the paper's fit
+   z* = 1089.4, redshift of equal energy 3345, 100 theta* = 1.04137, r_d = 147.59 Mpc
+   time along the reference solution at z*: 3.741e+05 yr; today 13.810 Gyr
+   comoving distance to z*: 13945.4 Mpc, 3.163 Hubble radii; the horizon today, c times the conformal time: 14227.2 Mpc
+   the same for the massless fit: z* = 1089.6, today 13.795 Gyr, distance 13926.9 Mpc, horizon 14208.2 Mpc
+
+5. The multipoles below 30 at the paper's fit, against Planck's published spectra
+   the paper's fit less the standard model's best fit, over 28 multipoles each: TT -0.78 in the full-sky form and -0.90 by the errors; EE -0.21; TE +0.25
+   the quadrupole: measured 226, the paper's fit 1,023, the standard model 1,017 microkelvin squared; the measured value is 0.22 of the paper's fit
+
+total time 81 s

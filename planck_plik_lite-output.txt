@@ -1,0 +1,3 @@
+The Planck 2018 high-multipole likelihood, Plik lite (planck_plik_lite.py)
+613 band powers: 215 TT at multipoles 30 to 2508, 199 TE and 199 EE at 30 to 1996
+known answer, the reference spectrum Dl_planck2015fit.dat at A_planck = 1: chi^2 = 582.669625, ln L = -291.33481235; the release gives ln L = -291.33481235; reproduced: yes

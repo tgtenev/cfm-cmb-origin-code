@@ -1,0 +1,3 @@
+# The checksums and the outputs are kept byte for byte, so that they compare equal on every system.
+data/** -text
+*-output.txt -text

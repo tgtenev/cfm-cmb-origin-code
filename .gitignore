@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.err
+data/*/
+!data/README.md
+!data/fetch_data.py
+!data/SHA256SUMS
