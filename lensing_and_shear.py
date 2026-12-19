@@ -6,7 +6,7 @@ paper's fit and for the paper's model, in the halo model of the dark-matter pape
 Appendix A). For each data set it gives the predicted power over the measured power, the inverse of the amplitude
 fitted to the data, with the chi^2 at unit amplitude, and for the shear also the chi^2 with the amplitude fitted.
 
-The machinery is release 1.0.6 of the code of the dark-matter papers (doi:10.5281/zenodo.25392931), imported
+The machinery is release 1.0.6 of the code of the dark-matter papers (doi:10.5281/zenodo.24533732), imported
 unchanged: its CAMB template of the matter power with HMcode-2020 (lensing_common.Template), its Limber grids and
 likelihoods (samples.Web) and its halo model (halo_model.Model and WebGrid), with the baryons outside bodies on the
 capped pattern of the dark sessile mass (web_bodies.capped_baryons), as in that release's model of the web. The release
@@ -70,7 +70,7 @@ def exact(web, Ps):
     d, W = web.d, web.Cinv
     a = (float(v @ W @ d) + float(d @ W @ v)) / (2.0 * float(v @ W @ v))
     r, r1 = d - a * v, d - v
-    return dict(chi1=float(r1 @ W @ r1), best=float(r @ W @ r))
+    return dict(chi1=float(r1 @ W @ r1), best=float(r @ W @ r), sig=1.0 / math.sqrt(float(v @ W @ v)))
 
 
 def child(background, data):
@@ -129,7 +129,11 @@ def child(background, data):
             st = web.stats(Pc, Ps)
             x = exact(web, Ps)
             r = dict(pl=1.0 / st['pl_alpha'], pl_chi2=st['pl_chi2'], act=1.0 / st['act_alpha'], act_chi2=st['act_chi2'],
-                     sh=1.0 / st['sh_alpha'], sh_chi2=x['chi1'], sh_fit=x['best'])
+                     sh=1.0 / st['sh_alpha'], sh_chi2=x['chi1'], sh_fit=x['best'],
+                     # the amplitudes (data = amplitude x model), their 1-sigma errors and the sizes of the data
+                     pl_a=st['pl_alpha'], pl_sig=st['pl_err'], act_a=st['act_alpha'], act_sig=st['act_err'],
+                     sh_a=st['sh_alpha'], sh_sig=x['sig'], n_pl=int(web.pl.data.size), n_act=int(web.act.data.size),
+                     n_sh=int(web.d.size))
             out[run][var] = r
             print(f"      {label:<85} {r['pl']:7.4f} {r['pl_chi2']:6.2f} {r['act']:7.4f} {r['act_chi2']:6.2f} {r['sh']:7.4f} "
                   f"{r['sh_chi2']:7.2f} {r['sh_fit']:7.2f}")
@@ -189,6 +193,17 @@ def main():
       f"{std['act']:.3f} (ACT), short by {1 - std['pl']:.1%} and {1 - std['act']:.1%}, chi^2 {std['pl_chi2']:.1f} and {std['act_chi2']:.1f}; "
       f"the paper's model {mod['pl']:.3f} and {mod['act']:.3f}, short by {1 - mod['pl']:.1%} and {1 - mod['act']:.1%}, "
       f"chi^2 {mod['pl_chi2']:.1f} and {mod['act_chi2']:.1f}")
+    P(f"   the measured amplitudes' 1-sigma errors, from the data's covariances: Planck {std['pl_sig'] / std['pl_a']:.2%} on "
+      f"{std['n_pl']} band powers, ACT {std['act_sig'] / std['act_a']:.2%} on {std['n_act']}, the shear "
+      f"{std['sh_sig'] / std['sh_a']:.2%} (the standard model) and {mod['sh_sig'] / mod['sh_a']:.2%} (the paper's model) on "
+      f"{std['n_sh']} points")
+    P('   predicted over measured, with the range that each measurement allows at 1 sigma (Figure 9):')
+    for label, r in (('the standard model', std), ("the paper's model", mod)):
+        cells = []
+        for key, name in (('pl', 'Planck'), ('act', 'ACT'), ('sh', 'shear')):
+            a, s = r[key + '_a'], r[key + '_sig']
+            cells.append(f"{name} {1.0 / a:.4f} ({1.0 / (a + s):.4f} to {1.0 / (a - s):.4f})")
+        P(f"      {label:<20} " + '   '.join(cells))
     m0 = ml['web-model']['gal13:none']
     P(f"   the paper's model with every species massless: lensing chi^2 {m0['pl_chi2']:.1f} (Planck) and {m0['act_chi2']:.1f} (ACT)")
     p0 = pl['web-model']['standard']

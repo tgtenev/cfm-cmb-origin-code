@@ -46,6 +46,10 @@ The lensing of the microwave background and the cosmic shear in the halo model o
 
 4. The numbers of Section IV.D and Figure 9 that the halo model computes
    lensing of the microwave background, predicted over measured power: the standard model 0.973 (Planck) and 0.965 (ACT), short by 2.7% and 3.5%, chi^2 9.7 and 15.5; the paper's model 0.975 and 0.968, short by 2.5% and 3.2%, chi^2 9.5 and 15.1
+   the measured amplitudes' 1-sigma errors, from the data's covariances: Planck 2.60% on 9 band powers, ACT 2.53% on 10, the shear 5.66% (the standard model) and 5.71% (the paper's model) on 225 points
+   predicted over measured, with the range that each measurement allows at 1 sigma (Figure 9):
+      the standard model   Planck 0.9730 (0.9484 to 0.9990)   ACT 0.9653 (0.9415 to 0.9903)   shear 1.3639 (1.2908 to 1.4457)
+      the paper's model    Planck 0.9752 (0.9504 to 1.0012)   ACT 0.9678 (0.9440 to 0.9930)   shear 1.5618 (1.4775 to 1.6563)
    the paper's model with every species massless: lensing chi^2 8.9 (Planck) and 13.7 (ACT)
    the standard model at its own Planck 2018 fit: lensing 0.998 (Planck) and 0.992 (ACT); shear 1.470 times the data
    cosmic shear: the standard model 1.364 times the measured power (chi^2 314.6), 16.8% in amplitude; the paper's model 1.562 (chi^2 374.4)
@@ -55,4 +59,4 @@ The lensing of the microwave background and the cosmic shear in the halo model o
    the systems at the cosmic proportion: shear 1.363 against the standard model's 1.364 (chi^2 312.6 against 314.6; with the amplitude fitted 272.0 against 273.9)
    the systems at 7.6 times their baryons over the cosmic proportion: shear power +14.6%, lensing power +0.23% (Planck) and +0.29% (ACT)
 
-total time 11 s
+total time 10 s

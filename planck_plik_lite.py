@@ -9,7 +9,7 @@ The fits add the release's Gaussian prior on A_planck, 1 +- 0.0025, as a separat
 Known answer. At the reference spectrum Dl_planck2015fit.dat, the release's Plik lite code returns
 ln L = -291.33481235418, that is chi^2 = 582.6696 on the 613 band powers with A_planck = 1, and so must this module.
 
-The module is the reader of release 1.0.6 of the code of the dark-matter papers (doi:10.5281/zenodo.25392931,
+The module is the reader of release 1.0.6 of the code of the dark-matter papers (doi:10.5281/zenodo.24533732,
 web/peaks_likelihood.py, MIT License), with the data folder of this repository.
 Inputs: data/plik_lite/ (cl_cmb_plik_v22.dat, c_matrix_plik_v22.dat, blmin.dat, blmax.dat, bweight.dat, Dl_planck2015fit.dat).
 Run alone, from the repository root, it checks the known answer and writes planck_plik_lite-output.txt (a few seconds):

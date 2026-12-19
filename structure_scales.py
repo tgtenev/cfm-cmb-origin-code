@@ -62,7 +62,7 @@ def main():
         r1 = brentq(lambda r: sigma(r) * f - 1, 2e-3, 3000.0)
         m = 4 * math.pi / 3 * rho_m * r1 ** 3
         v = math.sqrt(G_MPC * m / (r1 / 178 ** (1 / 3)))
-        P(f'   f = {f:4.1f}: radius {r1:9.3f} Mpc, mass {m:.2e} solar masses, internal speed {v:8.1f} km/s')
+        P(f'   f = {f:4.1f}: radius {r1:10.4f} Mpc, mass {m:.3e} solar masses, internal speed {v:9.2f} km/s')
 
     P('')
     P('2. The binding that the baryons of a system supply')

@@ -1,0 +1,24 @@
+Numbers of the text from the paper's fit and the printed lines of other scripts (text_numbers.py)
+   the paper's fit: h = 0.68004, ombh2 0.02256, ns 0.9702, ln(1e10 A_s) 3.05029; matter share 0.304, Omega_K -0.0010
+
+1. The optical depth of gas ionized out to z = 7.7 (Section IV.A)
+   hydrogen and helium fully ionized throughout: tau = 0.0581
+   helium singly ionized above z = 3.5, doubly below: tau = 0.0554
+
+2. The causal horizon at the last-scattering surface (Section II.B)
+   conformal time at the surface 281.8 Mpc (forest_bound-output.txt), distance 13945.4 Mpc (surface-output.txt):
+   the horizon subtends 1.16 degrees in radius and 2.32 degrees across
+
+3. The curvature perturbation per logarithmic interval at a wavelength of 1 pc (Section V.B)
+   exact scale invariance, n_s = 1.0: 4.60e-05
+   the fitted tilt, n_s = 0.9702: 3.48e-05
+   a tilt of one unit toward small scales, n_s = 2.0: 5.15e-01
+
+4. The tensor power of the rapid expansion at the least rates that the forest admits (Section V.A)
+   tensor power 2 H^2 / (pi^2 M_Pl^2), M_Pl = 2.435e+27 eV the reduced Planck mass; scalar amplitude 2.1121e-09
+   s = 0: 3.27e+10 times today's rate, H = 4.743e-23 eV; tensor power 7.69e-101, against the scalar 3.6e-92
+   s = 1: 1.1e+11 times today's rate, H = 1.596e-22 eV; tensor power 8.70e-100, against the scalar 4.1e-91
+   a ratio of tensor to scalar power of 0.003, the Simons Observatory's target error, needs H = 1.36e+22 eV, 9.4e+54 times today's rate
+   a ratio of tensor to scalar power of 0.036, the BICEP/Keck bound, needs H = 4.72e+22 eV, 3.3e+55 times today's rate
+
+total time 0 s
